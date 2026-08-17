@@ -1,8 +1,10 @@
+
+
 # lumen-swoole
 
 ## Documention
 
-1. copy `package_path\Config\swooleserver.php` to `project_path\config\swooleserver.php`
+1. copy `package_path\src\Config\swooleserver.php` to `project_path\config\swooleserver.php`
 2. edit `public\app.php`
 
 ```
